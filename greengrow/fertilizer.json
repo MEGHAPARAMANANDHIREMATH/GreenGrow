@@ -1,0 +1,104 @@
+{
+  "wheat": {
+    "soils": {
+      "red": {
+        "fertilizer": "Urea (ಯೂರಿಯಾ)",
+        "qty_per_acre": 50,
+        "unit": "ಕೆಜಿ",
+        "npk": "46-0-0 (N-46%, P-0%, K-0%) — ನೈಟ್ರೋಜನ್ 46%, ಫಾಸ್ಫರಸ್ 0%, ಪೊಟಾಶಿಯಂ 0%",
+        "eco_tip": "Apply half before sowing, half at tillering. Use compost to improve soil.",
+        "eco_tip_kn": "ಅರ್ಧದಷ್ಟು ಬೀಜ ಬಿತ್ತನೆಗೂ ಮೊದಲು ಮತ್ತು ಉಳಿದಷ್ಟು ಮೊಳೆಯುವ ಸಮಯದಲ್ಲಿ ಹಾಕಿ. ಮಣ್ಣಿನ ಗುಣಮಟ್ಟ ಸುಧಾರಿಸಲು ಕಂಪೋಸ್ಟ್ ಬಳಸಿ."
+      },
+      "black": {
+        "fertilizer": "NPK 20:20:0 (ಎನ್‌ಪಿಕೆ ೨೦:೨೦:೦)",
+        "qty_per_acre": 40,
+        "unit": "ಕೆಜಿ",
+        "npk": "20-20-0 (N-20%, P-20%, K-0%) — ನೈಟ್ರೋಜನ್ 20%, ಫಾಸ್ಫರಸ್ 20%, ಪೊಟಾಶಿಯಂ 0%",
+        "eco_tip": "Add organic manure and practice crop rotation.",
+        "eco_tip_kn": "ಸಾವಯವ ಗೊಬ್ಬರ ಸೇರಿಸಿ ಮತ್ತು ಬೆಳೆ ಪರಿವರ್ತನೆ ಪದ್ಧತಿ ಅನುಸರಿಸಿ."
+      }
+    },
+    "default": {
+      "fertilizer": "Urea (ಯೂರಿಯಾ)",
+      "qty_per_acre": 50,
+      "unit": "ಕೆಜಿ",
+      "npk": "46-0-0 (N-46%, P-0%, K-0%) — ನೈಟ್ರೋಜನ್ 46%, ಫಾಸ್ಫರಸ್ 0%, ಪೊಟಾಶಿಯಂ 0%",
+      "eco_tip": "Balanced application + compost recommended.",
+      "eco_tip_kn": "ಸಮತೋಲನ ಗೊಬ್ಬರ ಬಳಕೆ ಮತ್ತು ಕಂಪೋಸ್ಟ್ ಶಿಫಾರಸು ಮಾಡಲಾಗಿದೆ."
+    }
+  },
+
+  "rice": {
+    "soils": {
+      "sandy": {
+        "fertilizer": "DAP (ಡಿಎಪಿ)",
+        "qty_per_acre": 60,
+        "unit": "ಕೆಜಿ",
+        "npk": "18-46-0 (N-18%, P-46%, K-0%) — ನೈಟ್ರೋಜನ್ 18%, ಫಾಸ್ಫರಸ್ 46%, ಪೊಟಾಶಿಯಂ 0%",
+        "eco_tip": "Split applications and use green manure where possible.",
+        "eco_tip_kn": "ಗೊಬ್ಬರವನ್ನು ವಿಭಜಿತ ಪ್ರಮಾಣದಲ್ಲಿ ಹಾಕಿ ಮತ್ತು ಸಾಧ್ಯವಾದರೆ ಹಸಿರು ಗೊಬ್ಬರ ಬಳಸಿ."
+      },
+      "loamy": {
+        "fertilizer": "Compost (ಕಂಪೋಸ್ಟ್)",
+        "qty_per_acre": 80,
+        "unit": "ಕೆಜಿ",
+        "npk": "Organic (ಸಾವಯವ) — ನೈಸರ್ಗಿಕ ಪೋಷಕಾಂಶಗಳಿಂದ ತುಂಬಿರುವದು",
+        "eco_tip": "Compost improves water retention and yields.",
+        "eco_tip_kn": "ಕಂಪೋಸ್ಟ್ ನೀರಿನ ಉಳಿವನ್ನು ಮತ್ತು ಬೆಳೆಯ ಉತ್ಪಾದಕತೆಯನ್ನು ಹೆಚ್ಚಿಸುತ್ತದೆ."
+      },
+      "black": {
+        "fertilizer": "DAP (ಡಿಎಪಿ)",
+        "qty_per_acre": 60,
+        "unit": "ಕೆಜಿ",
+        "npk": "18-46-0 (N-18%, P-46%, K-0%) — ನೈಟ್ರೋಜನ್ 18%, ಫಾಸ್ಫರಸ್ 46%, ಪೊಟಾಶಿಯಂ 0%",
+        "eco_tip": "Use recommended doses and avoid excess nitrogen.",
+        "eco_tip_kn": "ಶಿಫಾರಸು ಮಾಡಿದ ಪ್ರಮಾಣಗಳನ್ನು ಬಳಸಿ ಮತ್ತು ನೈಟ್ರೋಜನ್ ಹೆಚ್ಚು ಬಳಸಬೇಡಿ."
+      }
+    },
+    "default": {
+      "fertilizer": "DAP (ಡಿಎಪಿ)",
+      "qty_per_acre": 60,
+      "unit": "ಕೆಜಿ",
+      "npk": "18-46-0 (N-18%, P-46%, K-0%) — ನೈಟ್ರೋಜನ್ 18%, ಫಾಸ್ಫರಸ್ 46%, ಪೊಟಾಶಿಯಂ 0%",
+      "eco_tip": "Use recommended doses and avoid excess nitrogen.",
+      "eco_tip_kn": "ಶಿಫಾರಸು ಮಾಡಿದ ಪ್ರಮಾಣಗಳನ್ನು ಬಳಸಿ ಮತ್ತು ನೈಟ್ರೋಜನ್ ಹೆಚ್ಚು ಬಳಸಬೇಡಿ."
+    }
+  },
+
+  "tomato": {
+    "soils": {
+      "loamy": {
+        "fertilizer": "NPK 10:26:26 (ಎನ್‌ಪಿಕೆ ೧೦:೨೬:೨೬)",
+        "qty_per_acre": 120,
+        "unit": "ಕೆಜಿ",
+        "npk": "10-26-26 (N-10%, P-26%, K-26%) — ನೈಟ್ರೋಜನ್ 10%, ಫಾಸ್ಫರಸ್ 26%, ಪೊಟಾಶಿಯಂ 26%",
+        "eco_tip": "Side-dress nitrogen during fruiting; use organic mulch.",
+        "eco_tip_kn": "ಹಣ್ಣಿನ ಬೆಳವಣಿಗೆಯ ಸಮಯದಲ್ಲಿ ನೈಟ್ರೋಜನ್ ಹಾಕಿ; ಸಾವಯವ ಮಲ್ಚ್ ಬಳಸಿ."
+      },
+      "sandy": {
+        "fertilizer": "Compost + NPK (ಕಂಪೋಸ್ಟ್ + ಎನ್‌ಪಿಕೆ)",
+        "qty_per_acre": 100,
+        "unit": "ಕೆಜಿ",
+        "npk": "10-26-26 (N-10%, P-26%, K-26%) — ನೈಟ್ರೋಜನ್ 10%, ಫಾಸ್ಫರಸ್ 26%, ಪೊಟಾಶಿಯಂ 26%",
+        "eco_tip": "Improve water retention with compost and mulch.",
+        "eco_tip_kn": "ಕಂಪೋಸ್ಟ್ ಮತ್ತು ಮಲ್ಚ್ ಬಳಸಿ ನೀರಿನ ಉಳಿವನ್ನು ಹೆಚ್ಚಿಸಿ."
+      },
+      "red": {
+        "fertilizer": "NPK 12:32:16 (ಎನ್‌ಪಿಕೆ ೧೨:೩೨:೧೬)",
+        "qty_per_acre": 110,
+        "unit": "ಕೆಜಿ",
+        "npk": "12-32-16 (N-12%, P-32%, K-16%) — ನೈಟ್ರೋಜನ್ 12%, ಫಾಸ್ಫರಸ್ 32%, ಪೊಟಾಶಿಯಂ 16%",
+        "eco_tip": "Add potash for fruit size and use organic compost.",
+        "eco_tip_kn": "ಹಣ್ಣಿನ ಗಾತ್ರ ಹೆಚ್ಚಿಸಲು ಪೊಟಾಶ್ ಸೇರಿಸಿ ಮತ್ತು ಸಾವಯವ ಕಂಪೋಸ್ಟ್ ಬಳಸಿ."
+      }
+    },
+    "default": {
+      "fertilizer": "Balanced NPK (ಸಮತೋಲನ ಎನ್‌ಪಿಕೆ)",
+      "qty_per_acre": 100,
+      "unit": "ಕೆಜಿ",
+      "npk": "10-26-26 (N-10%, P-26%, K-26%) — ನೈಟ್ರೋಜನ್ 10%, ಫಾಸ್ಫರಸ್ 26%, ಪೊಟಾಶಿಯಂ 26%",
+      "eco_tip": "Use organic amendments to reduce chemical use.",
+      "eco_tip_kn": "ರಾಸಾಯನಿಕ ಬಳಕೆಯನ್ನು ಕಡಿಮೆ ಮಾಡಲು ಸಾವಯವ ಪರಿಷ್ಕರಣೆಗಳನ್ನು ಬಳಸಿ."
+    }
+  }
+}
